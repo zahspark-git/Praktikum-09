@@ -45,4 +45,4 @@ C:\xampp\htdocs\Praktikum-09\
 - Kelas Induk (Hewan) : Method suara() default -> "Suara hewan"
 - Kucing              : Override suara()      -> "Meong!"
 - Anjing              : Override suara()      -> "Guk guk!"
-- Ayam                : Override suara()      -> "Kukuruyuk!"
+- Ayam                : Override suara()      -> "Kukuruyuk!"r
